@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#7a5cff,#a855f7);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* container */
+.container{
+    margin-top: 120px;
+    width: 400px;
+}
+
+/* input card */
+.task{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    }
+
+/* input */
+.task input{
+    width: 100%;
+    padding: 14px 90px 14px 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 16px;
+}
+
+/* add button */
+.task .btn{
+    position: absolute;
+    right: 30px;
+    top: 26%;
+    border: none;
+    background-color: #a855f7;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/* tasks card */
+.tasks{
+    margin-top: 25px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* tasks list */
+.tasks .newTasks{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* single task */
+.tasks .newTasks li{
+    list-style: none;
+    font-size: 16px;
+    background: #f8f8f8;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #eee;
+}
+
+/* delete button */
+.tasks button{
+    background: #7a5cff;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
